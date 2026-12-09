@@ -1,20 +1,20 @@
 {
-  "name": "dscribe",
-  "package": "dscribe",
-  "version": "1.0.0",
-  "title": "مكتبة dscribe — مكتبة dscribe للغة APL للغة APL",
-  "description": "مكتبة dscribe للغة APL. كلمات عربية للغة APL تلف حزمة dscribe.",
-  "entry": "dscribe_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "dscribe"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "dscribe"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-dscribe"
+ "name": "dscribe",
+ "package": "dscribe",
+ "version": "1.0.0",
+ "title": "مكتبة dscribe للغة APL",
+ "description": "مكتبة dscribe للغة APL. كلمات عربية للغة APL تلف حزمة dscribe.",
+ "entry": "dscribe_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "dscribe"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "dscribe"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-dscribe"
 }
