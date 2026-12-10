@@ -3,7 +3,7 @@
  "package": "dscribe",
  "version": "1.0.0",
  "title": "مكتبة dscribe للغة APL",
- "description": "مكتبة dscribe للغة APL. كلمات عربية للغة APL تلف حزمة dscribe.",
+ "description": "وصف الأنظمة الذرية للتعلّم الآلي بأسماء عربية: واصفات ACSF وتوليدها.",
  "entry": "dscribe_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
